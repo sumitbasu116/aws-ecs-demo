@@ -9,5 +9,4 @@ public class AwsEcsDemoApplication {
 	public static void main(String[] args) {
 		SpringApplication.run(AwsEcsDemoApplication.class, args);
 	}
-
 }
