@@ -80,6 +80,7 @@
 				</configuration>
 			</plugin>
 		</plugins>
+		<finalName>spring-ecs-ecr-demo</finalName>
 	</build>
 
 </project>
